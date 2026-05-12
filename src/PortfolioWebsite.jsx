@@ -63,8 +63,8 @@ export default function PortfolioWebsite() {
           </h2>
 
           <p className="mt-8 max-w-3xl text-xl leading-8 text-slate-300">
-            CS student at Chapman University focused on Unity multiplayer systems,
-            backend development, and real-time interactive experiences.
+            Graduating May 2026 with a B.S. in Computer Science, focused on multiplayer
+            game systems, backend development, and real-time interactive experiences.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -103,8 +103,8 @@ export default function PortfolioWebsite() {
             </h3>
 
             <p className="text-lg leading-8 text-slate-300">
-              Experience with React, APIs, Flask, backend systems,
-              multiplayer networking, and full-stack applications.
+              Experience building full-stack applications, multiplayer networking systems,
+              and backend infrastructure using React, Flask, APIs, AWS, and real-time networking frameworks.
             </p>
           </div>
 
@@ -114,25 +114,22 @@ export default function PortfolioWebsite() {
             </h3>
 
             <p className="text-lg leading-8 text-slate-300">
-              Built multiplayer Unity projects using Photon Fusion and PurrNet,
-              along with gameplay systems, AI mechanics, and networking.
+              Developed 60+ gameplay, UI, and networking systems across multiplayer Unity projects
+              using Photon Fusion and PurrNet, including client prediction and server-authoritative architecture.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-10 backdrop-blur-md">
-        <h3 className="mb-4 text-3xl font-bold">
-          Content Creation
-        </h3>
+            <h3 className="mb-4 text-3xl font-bold">
+              Content Creation
+            </h3>
 
-        <p className="text-lg leading-8 text-slate-300">
-        Built an audience across YouTube, TikTok, and Instagram with 30K+ subscribers and millions of views.
-        </p>
-
-      <p className="mt-4 text-xs text-cyan-300/80">
-        (Can help advertise your product lol)
-      </p>
-      </div>
-          
+            <p className="text-lg leading-8 text-slate-300">
+              Built audiences across YouTube, TikTok, and Instagram totaling
+              30K+ subscribers, 25M+ views, and 450K+ hours watched through
+              analytics-driven content iteration and audience optimization.
+            </p>
+          </div>
 
         </div>
       </section>
@@ -169,8 +166,8 @@ export default function PortfolioWebsite() {
             </h3>
 
             <p className="mt-4 text-lg leading-8 text-slate-300">
-              IEEE GameSIG finalist multiplayer first-person magic game featuring
-              voice-activated spellcasting and real-time networking.
+              2026 IEEE GameSIG finalist multiplayer dungeon crawler featuring voice-activated
+              spellcasting, cooperative gameplay, and server-authoritative real-time networking.
             </p>
 
           </div>
@@ -196,8 +193,8 @@ export default function PortfolioWebsite() {
             </h3>
 
             <p className="mt-4 text-lg leading-8 text-slate-300">
-              Multiplayer iOS racing game built during a SWE internship featuring
-              real-time multiplayer gameplay across a recreation of the Grand Canyon.
+              Multiplayer iOS kayak racing game built during a SWE internship featuring
+              real-time networking, AWS-hosted servers, and gameplay systems supporting up to 10 players.
             </p>
 
           </div>
@@ -223,8 +220,7 @@ export default function PortfolioWebsite() {
             </h3>
 
             <p className="mt-4 text-lg leading-8 text-slate-300">
-              Anime-inspired extraction horror game where players search for
-              randomly spawned items while navigating dangerous environments.
+            Developed an extraction horror game featuring 10+ gameplay systems and 30+ collectible items, including randomized spawning, timed capture objectives, bingo-based progression, player damage systems, and an X-ray vision mechanic.
             </p>
 
           </div>
@@ -250,8 +246,8 @@ export default function PortfolioWebsite() {
             </h3>
 
             <p className="mt-4 text-lg leading-8 text-slate-300">
-              SacHacks 2nd place web app using AI emotion analysis and Spotify APIs
-              to generate personalized playlists from facial expressions.
+              SacHacks 2nd place hackathon project built in under 24 hours by a team of 4,
+              using AI emotion analysis and Spotify APIs to generate playlists from facial expressions.
             </p>
 
           </div>
