@@ -362,6 +362,10 @@ export default function PortfolioWebsite() {
               text: "View Devpost",
               link: "https://devpost.com/software/emotify-a5hw4y",
             }}
+              secondaryButton={{
+              text: "GitHub",
+              link: "https://github.com/TylerKay/Emotify",
+            }}
             learnMore={[
               "Built frontend systems using React and TypeScript.",
               "Worked on frontend/backend integration under a 24-hour hackathon deadline.",
