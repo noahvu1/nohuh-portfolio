@@ -325,27 +325,33 @@ export default function PortfolioWebsite() {
           ]}
           />
 
-          {/* Gridlock */}
-          <ProjectCard
-            title="Gridlock"
-            video="/videos/gridlock.mp4"
-            shortDescription="Solo passion project focused on experimenting with horror gameplay systems, immersive player interactions, and replayability in Unity."
+          {/* PokerLedger */}
+                    <ProjectCard
+            title="Nohuh Poker Tracker"
+            video="/videos/pokerledger.mp4"
+            shortDescription="Designed and built a full-featured personal poker session tracker deployed live on the web. Tracks buy-ins, cash-outs, session duration, and location while computing lifetime stats including net profit, hourly rate, win/loss record, and win streaks in real time."
             tech={[
-              "Unity",
-              "Gameplay Systems",
-              "Horror",
-              "Solo Project",
+              "HTML",
+              "CSS",
+              "JavaScript",
+              "Chart.js",
+              "Vercel",
             ]}
+            primaryButton={{
+              text: "Live Site",
+              link: "https://nohuhpoker.vercel.app",
+            }}
             learnMore={[
-              "Built entirely independently as a passion project.",
-              "Developed randomized item spawning and extraction-style gameplay systems.",
-              "Implemented bingo-based progression and player damage systems.",
-              "Created an X-ray mechanic that reveals hidden objectives while restricting movement.",
-              "Focused heavily on atmosphere, replayability, and gameplay experimentation.",
-              "Project is still in active development and experimentation.",
+              "Built entirely with vanilla HTML, CSS, and JavaScript — no frameworks or build tools.",
+              "Persists all session data locally in the browser using localStorage with no backend required.",
+              "Computes real-time stats including lifetime net, hourly rate, win/loss ratio with percentage, and current win streak.",
+              "Supports a starting balance onboarding flow that carries over previous net, wins, losses, and win streak without distorting hourly rate calculations.",
+              "Features a chip trail — a visual row of colored poker chips representing the last 14 sessions at a glance.",
+              "Includes a togglable cumulative net-over-time line chart built with Chart.js.",
+              "Integrated a unique visitor counter and a Formspree-powered contact form that delivers messages directly to email.",
+              "Deployed via GitHub with automatic redeployment on push through Vercel.",
             ]}
           />
-
           {/* Emotify */}
           <ProjectCard
             title="Emotify"
